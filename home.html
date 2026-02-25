@@ -1,114 +1,99 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link rel="stylesheet" href="home.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stream Flix</title>
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="home.css" />
 </head>
+
 <body>
-     <header>
-        <div class="navbar">
-             <div class="navlogo">
-                <a id="logo" href="home.html" >STREAM FLIX</a>
 
-             </div>
+  <!-- NAVBAR -->
+  <header>
+    <div class="navbar">
+      <a id="logo" href="home.html">STREAM FLIX</a>
 
-             <div class="navlink">
-                 <a id="nav" href="home.html" >Home</a>
-                 <a id="nav" href="movies.html">Movies</a>
-                 <a id="nav" href="series.html">Series</a>
+      <div class="navlink">
+        <a id="nav" href="home.html">Home</a>
+        <a id="nav" href="movies.html">Movies</a>
+        <a id="nav" href="series.html">Series</a>
+      </div>
 
-             </div>
+      <div class="navicon">
+        <a href="search.html"><i id="icon" class="fa-solid fa-magnifying-glass"></i></a>
+        <a href="profile.html"><i id="icon" class="fa-solid fa-circle-user"></i></a>
+      </div>
+    </div>
+  </header>
 
-              <div class="navicon">
-       <a href="search.html"><i id="icon" class="fa-solid fa-magnifying-glass"></i></a> 
-       <a href="profile.html"><i id="icon" class="fa-solid fa-circle-user"></i></a>
+  <!-- MAIN -->
+  <main id="color">
 
-        </div>
+    <!-- FEATURED MOVIE -->
+    <section id="movie">
+      <img
+        id="img"
+        src="https://w0.peakpx.com/wallpaper/559/369/HD-wallpaper-parasite-movie-poster.jpg"
+        alt="Featured Movie"
+      />
+    </section>
 
+    <section id="info">
+      <h1 id="name">Featured Movie</h1>
+      <p>Parasite (Korean Movie)</p>
+      <button id="button">Watch Now</button>
+    </section>
+
+    <!-- TRENDING -->
+    <h2 class="section-title">Trending Movies</h2>
+    <div class="grid">
+      <img src="https://images-cdn.ubuy.co.in/68901f6ae49b8c404602f009-the-batman-movie-poster-glossy-quality.jpg" />
+      <img src="https://i.etsystatic.com/37166133/r/il/7f0007/4087901602/il_fullxfull.4087901602_6jkw.jpg" />
+      <img src="https://i.pinimg.com/474x/da/d6/a0/dad6a0c6d741404c2d9acd2038880b09.jpg" />
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5itk9cfqpZpNaFBfoy5Eo6XZK6-ent56pMQ&s" />
     </div>
 
-     </header>
-    <main id="color">
-      <div id="movie">
-        <img id="img" src="https://w0.peakpx.com/wallpaper/559/369/HD-wallpaper-parasite-movie-poster.jpg" alt="">
+    <!-- POPULAR -->
+    <h2 class="section-title">Popular Movies</h2>
+    <div class="grid">
+      <img src="https://m.media-amazon.com/images/I/91Cs3476iTL._AC_UF894,1000_QL80_.jpg" />
+      <img src="https://lumiere-a.akamaihd.net/v1/images/p_tangled_20509_cd0a5809.jpeg" />
+      <img src="https://m.media-amazon.com/images/I/81j4bDPgXQL._AC_UF894,1000_QL80_.jpg" />
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5itk9cfqpZpNaFBfoy5Eo6XZK6-ent56pMQ&s" />
+    </div>
 
-      </div>
-      <div id="info">
-        <h1 id="name">Featured Movie</h1>
-        <b id="name">Parasite (Korean Movie)</b>
-        <button id="button">Watch Know</button>
+  </main>
 
-      </div>
-       <div id="treanding">
-        Trending Movies
-       </div>
-       <img id="trend"src="https://images-cdn.ubuy.co.in/68901f6ae49b8c404602f009-the-batman-movie-poster-glossy-quality.jpg" >
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-box">
+      <h3>Stream Flix</h3>
+      <p>Your favourite movies & series in one place</p>
+    </div>
 
-       <img id="trend"src="https://i.etsystatic.com/37166133/r/il/7f0007/4087901602/il_fullxfull.4087901602_6jkw.jpg" >
+    <div class="footer-box">
+      <h3>Quick Links</h3>
+      <p><a href="home.html">Home</a></p>
+      <p><a href="movies.html">Movies</a></p>
+      <p><a href="series.html">Series</a></p>
+    </div>
 
-       <img  id="trend"src="https://lh5.googleusercontent.com/proxy/ESRSehJS_92Jf5c_VYupL28gDHuQpafvt29zF1__CgUyz5sHWQSOqpT7OdojyXpVSF-55iMqdOarErXnnWni98JivE0U9vwDXqfL" >
+    <div class="footer-box">
+      <h3>Legal</h3>
+      <p><a href="#">About</a></p>
+      <p><a href="#">Privacy Policy</a></p>
+      <p><a href="#">Terms & Conditions</a></p>
+    </div>
+  </footer>
 
-       <img id="trend"src="https://i.pinimg.com/474x/da/d6/a0/dad6a0c6d741404c2d9acd2038880b09.jpg">
-
-       <div id="popular1">
-        Popular Movies
-       </div>
-       <img id="popular" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5itk9cfqpZpNaFBfoy5Eo6XZK6-ent56pMQ&s" >
-
-       <img id="popular" src="https://lumiere-a.akamaihd.net/v1/images/p_tangled_20509_cd0a5809.jpeg" >
-
-       <img id="popular" src="https://m.media-amazon.com/images/I/91Cs3476iTL._AC_UF894,1000_QL80_.jpg" >
-
-       <img id="popular" src="https://m.media-amazon.com/images/I/81j4bDPgXQL._AC_UF894,1000_QL80_.jpg" >
-       </div>
-       <hr>
-       </main>
-       <footer>
-          <div id="leftfooter">       
-            <b>Stream Flix </b>
-            <br>
-            <br>
-            <p>Your favourite movies & series in one place</p>
-
-            <div id="midfooter"> 
-            <b>Quick Links</b>
-            <br>
-            <br>
-            <ul style="list-style:none;">
-              <li><a href="">Home</a></li>
-              <br>
-              <li><a href="">Movies</a></li>
-              <br>
-              <li><a href="">Series</a></li>
-              <br>
-              <li><a href="">watchlist</a></li>
-            </ul>
-            </div>
-          <div id="rightfooter">   
-           <b>Legal</b>
-            <br>
-            <br>
-            <ul style="list-style:none;">
-              <li><a href="">About</a></li>
-              <br>
-              <li><a href="">Contact</a></li>
-              <br>
-              <li><a href="">Privacy policy</a></li>
-              <br>
-              <li><a href="">Terms & Conditions</a></li>
-            </ul>      
-          </div>
-          </div>
-          <hr>
-          <p id="p1">2026 Stream Flix. All rights reserved.</p>
-            
-       </footer>
-
-
-       
-       
 </body>
-</html> 
+</html>
